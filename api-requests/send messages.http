@@ -1,0 +1,6 @@
+### POST request to send messages to kafka server
+POST http://localhost:9191/producer-app/publishNew
+Content-Type: application/json
+
+{}
+###
